@@ -1,8 +1,8 @@
 # Off Road Racer: test builds
 
 **Off Road Racer** is an arcade off-road truck racer: short laps on compact dirt arenas, slidey handling,
-jumps, hills, turbo boost and cash pickups. Race, earn money, upgrade loop and couch multiplayer for up to
-4 players on one screen. It's an early test build, and your feedback shapes what comes next.
+jumps, hills, turbo boost and cash pickups. Race, earn money, upgrade loop, couch multiplayer for up to
+4 players on one screen, and online races with friends. It's an early test build, and your feedback shapes what comes next.
 
 This repo holds the playable builds and this guide only. **Download the latest build from
 [Releases](../../releases/latest).**
@@ -11,9 +11,14 @@ This repo holds the playable builds and this guide only. **Download the latest b
 
 - **Tour:** the career. Pick a truck and race through three tours (Rookie, Pro, Champion). Earn cash from
   places, pickups, fastest laps, clean races and overtakes, then spend it on Engine, Gearbox, Tires, Turbo
-  and Chassis upgrades. Finish top 3 to move on. Up to 4 players.
-- **Arcade:** free play. Any truck, any track, alone against the computer or with up to 4 players on one shared
-  screen (AI rivals can fill the grid).
+  and Chassis upgrades. Finish top 3 to move on. Up to 4 players. Choose **Standard Tour** (the game's
+  own tracks) or **Random Tour** (a new randomly generated track every race).
+- **Quick Play:** free play. Any truck, any track, alone against the computer (Single Player) or with up to
+  4 players on one shared screen (Local Multiplayer). AI rivals can fill the grid.
+- **Multiplayer:** online races. Host a game or join a friend's, up to 4 players across PCs (several
+  can share one PC). See [Playing online with friends](#playing-online-with-friends).
+- **Track Builder:** roll a random track, save it, and share it with a code that friends paste in.
+  Early version: a hand-editing tool comes later.
 - **Leaderboard:** best Tour scores.
 - **3 tracks, each raceable in both directions:** Stadium, Sunstone Mesa (desert) and Ridgeback Quarry.
 - **5 trucks:** Ranger (all-rounder), Bullet (top speed), Hopper (acceleration), Grizzly (heavy, grippy)
@@ -78,12 +83,43 @@ drives your truck. On-screen button names follow your controller.
 | Menus: move / select / back | Arrows, Enter, Esc, mouse | | D-pad, Cross, Circle | D-pad, A, B |
 | Fullscreen on / off | F11 | | | |
 
-**Local multiplayer:** choose Arcade, then multiplayer. Each player joins on their own device (Cross / A
+**Local multiplayer:** choose Quick Play, then Local Multiplayer. Each player joins on their own device (Cross / A
 on a controller, Space for keyboard 1, Enter for keyboard 2), picks a truck, and presses join again to
 ready up. Two people can share one keyboard.
 
 **Tips:** boosts are limited (3 per race to start), so save one for a straight. Laps count along the
 track, so cutting across the infield doesn't help. Hitting walls costs you the clean-race bonus.
+
+## Playing online with friends
+
+One person hosts and everyone else joins. Up to 4 players, and AI trucks fill the rest of the grid.
+
+**Host**
+1. Main menu > **Multiplayer** > type your name > **Host Game**.
+2. The lobby shows **Share with friends: <your address>**. Press **Copy** and send it to your friends.
+3. Check the line under it:
+   - ✓ *Port 24680 opened on your router automatically*: you're set.
+   - ✗ *Your router didn't open port 24680*: friends on other networks can't reach you yet. Either forward **UDP port 24680** to your PC in your router's settings, or use the no-port-forwarding option below.
+4. The first time you host, Windows may ask whether to let the game through the firewall. Allow it.
+5. When everyone shows **READY**, press **Start Race**. You pick the track, direction, laps and AI.
+
+**Join**
+1. Main menu > **Multiplayer** > type your name.
+2. Type the host's address under **Host's address**, then press **Join Game**.
+3. Pick your truck and skin, then press **Ready**.
+
+**Same Wi-Fi?** Use the host's *Same Wi-Fi* address instead (it looks like 192.168.x.x). No port forwarding is needed.
+
+**No port forwarding (Tailscale or ZeroTier)**
+If the host can't open the port, everyone installs the same free app and joins one private network:
+- [Tailscale](https://tailscale.com/download): the host invites everyone to their tailnet (or shares their PC with them). The host's Tailscale address starts with 100. and appears in the lobby as *(Tailscale)*.
+- [ZeroTier](https://www.zerotier.com/download/): the host creates a network and everyone joins it by its network ID. Use the host's ZeroTier address from the lobby's *Same Wi-Fi, Tailscale or ZeroTier* line.
+
+Then join with that address the same way as above.
+
+**Everyone needs the same version** of the game (shown bottom-right on the main menu). Builds that don't match may refuse to connect.
+
+Online play is new and basic: there's no reconnect if someone drops, and bumping into other trucks can look a little off with a slow connection. Please report what you see.
 
 ## Reporting bugs and feedback
 
