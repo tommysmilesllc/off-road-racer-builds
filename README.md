@@ -1,7 +1,7 @@
 # Off Road Racer: test builds
 
 **Off Road Racer** is an arcade off-road truck racer: short laps on compact dirt arenas, slidey handling,
-jumps, hills, nitro boost and cash pickups, with a race, earn, upgrade loop and couch multiplayer for up to
+jumps, hills, turbo boost and cash pickups, with a race, earn, upgrade loop and couch multiplayer for up to
 4 players on one screen. It's an early test build, and your feedback shapes what comes next.
 
 This repo holds the playable builds and this guide only. **Download the latest build from
