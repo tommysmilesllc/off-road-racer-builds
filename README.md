@@ -1,7 +1,7 @@
 # Off Road Racer: test builds
 
 **Off Road Racer** is an arcade off-road truck racer: short laps on compact dirt arenas, slidey handling,
-jumps, hills, turbo boost and cash pickups, with a race, earn, upgrade loop and couch multiplayer for up to
+jumps, hills, turbo boost and cash pickups. Race, earn money, upgrade loop and couch multiplayer for up to
 4 players on one screen. It's an early test build, and your feedback shapes what comes next.
 
 This repo holds the playable builds and this guide only. **Download the latest build from
@@ -10,9 +10,9 @@ This repo holds the playable builds and this guide only. **Download the latest b
 ## What's in the game
 
 - **Tour:** the career. Pick a truck and race through three tours (Rookie, Pro, Champion). Earn cash from
-  places, pickups, fastest laps, clean races and overtakes, then spend it on Engine, Gearbox, Tires, Nitro
+  places, pickups, fastest laps, clean races and overtakes, then spend it on Engine, Gearbox, Tires, Turbo
   and Chassis upgrades. Finish top 3 to move on. Up to 4 players.
-- **Arcade:** free play. Any truck, any track, alone against AI or with up to 4 players on one shared
+- **Arcade:** free play. Any truck, any track, alone against the computer or with up to 4 players on one shared
   screen (AI rivals can fill the grid).
 - **Leaderboard:** best Tour scores.
 - **3 tracks, each raceable in both directions:** Stadium, Sunstone Mesa (desert) and Ridgeback Quarry.
